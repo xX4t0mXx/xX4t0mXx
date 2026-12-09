@@ -14,6 +14,8 @@ de programação e matemática, enquanto exploro o universo do pinguim mais amad
 src="https://raw.githubusercontent.com/xX4t0mXx/xX4t0mXx/main/assets/c.svg"/>
 <img align="left" alt="C++" width="35" style="padding-right:10px;"
 src="https://raw.githubusercontent.com/xX4t0mXx/xX4t0mXx/main/assets/cplusplus.svg"/>
+<img align="left" alt="Lua" width="30" style="padding-right:10px;"
+src="https://raw.githubusercontent.com/xX4t0mXx/xX4t0mXx/main/assets/lua.svg"/>
 
 <br/>
 
