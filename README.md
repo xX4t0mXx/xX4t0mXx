@@ -4,7 +4,7 @@
 
 Sou um desenvolvedor independente focado no desenvolvimento de motores de física e renderização.
 Desenvolvo jogos por hobby, aproveitando cada projeto para colocar em prática meus estudos
-de programação e matemática, enquanto exploro universo do pinguim mais amado de todos!
+de programação e matemática, enquanto exploro o universo do pinguim mais amado de todos!
 
 ---
 
