@@ -1,4 +1,27 @@
-## Hi there 👋
+# ✝ xX4t0mXx ✝
+
+**`Ao sem talento, obsessão!`**
+
+Sou um desenvolvedor independente focado no desenvolvimento de motores de física e renderização.
+Desenvolvo jogos por hobby, aproveitando cada projeto para colocar em prática meus estudos
+de programação e matemática, enquanto exploro universo do pinguim mais amado de todos!
+
+---
+
+### Linguagens
+
+<img align="left" alt="C" width="30" style="padding-right:10px;"
+src="https://raw.githubusercontent.com/xX4t0mXx/xX4t0mXx/main/assets/c.svg"/>
+<img align="left" alt="C++" width="35" style="padding-right:10px;"
+src="https://raw.githubusercontent.com/xX4t0mXx/xX4t0mXx/main/assets/cplusplus.svg"/>
+
+<br/>
+
+---
+
+### Estatísticas
+<img align="left" alt="GitHub Stats" height="200" style="padding-right:10px;"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=xX4t0mXx&theme=dark&layout=compact"/>
 
 <!--
 **xX4t0mXx/xX4t0mXx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
