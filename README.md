@@ -22,8 +22,7 @@ src="https://raw.githubusercontent.com/xX4t0mXx/xX4t0mXx/main/assets/lua.svg"/>
 ---
 
 ### Estatísticas
-<img align="left" alt="GitHub Stats" height="200" style="padding-right:10px;"
-src="https://github-stats-extended.vercel.app/api/top-langs?username=xX4t0mXx&theme=dark&layout=compact&langs_count=4"/>
+![STATS](https://github.com/xX4t0mXx/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 
 <!--
 **xX4t0mXx/xX4t0mXx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
