@@ -8,7 +8,7 @@ de programação e matemática, enquanto exploro o universo do pinguim mais amad
 
 ---
 
-### Linguagens
+### Minha Stack
 
 <img align="left" alt="C" width="30" style="padding-right:10px;"
 src="https://raw.githubusercontent.com/xX4t0mXx/xX4t0mXx/main/assets/c.svg"/>
@@ -21,8 +21,9 @@ src="https://raw.githubusercontent.com/xX4t0mXx/xX4t0mXx/main/assets/lua.svg"/>
 
 ---
 
-### Estatísticas
-![STATS](https://github.com/xX4t0mXx/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
+### 📈 Minhas Estatísticas
+![STATS](https://github.com/xX4t0mXx/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
+![LANGUAGES](https://github.com/xX4t0mXx/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 
 <!--
 **xX4t0mXx/xX4t0mXx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
